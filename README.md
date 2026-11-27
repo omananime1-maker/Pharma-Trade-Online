@@ -16,4 +16,4 @@ PharmaTrade.online is an international B2B medical trade ecosystem connecting ve
 2. **Structured B2B RFQs:** Streamlined Request for Quotation (RFQ) workflows tailored for hospital procurement officers, NGOs, and regional medical distributors.
 3. **Global Compliance & Audit Focus:** Built by healthcare supply chain specialists with 20 years of international procurement and logistics experience.
 
-Explore verified global suppliers or list your medical manufacturing catalog at [https://pharmatrade.online](https://pharmatrade.online).
+Explore verified global suppliers or list your medical manufacturing catalog at [https://pharmatrade.online](https://pharmatrade.online).. 
